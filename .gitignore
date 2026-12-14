@@ -1,0 +1,30 @@
+# =============================================================================
+# Whitelist-mode .gitignore
+# Ignore all files and directories by default; only explicitly whitelisted
+# deliverable paths below are tracked for GitHub uploads.
+#
+# Maintenance notes:
+# 1. Local development files (e.g., AGENTS.md, test scripts/data, caches, IDE
+#    configs) must remain off this whitelist so they are never pushed.
+# 2. Whenever deliverable files or directories are added, renamed, or removed
+#    (such as Lua ports, i18n files, or changes under tools/), update this
+#    whitelist AND AGENTS.md synchronously.
+# 3. Because .gitignore only applies to untracked files, removing an already-
+#    tracked path from this whitelist requires clearing it from the Git index:
+#      git rm --cached <path>
+# =============================================================================
+
+*
+
+# Repository metadata & documentation
+!/.gitignore
+!/LICENSE
+!/README.md
+
+# Core OBS scripts
+!/OBS_Time_Marker.py
+
+# Companion / legacy utility scripts
+!/tools/
+!/tools/copycut.bat
+!/tools/txt2pbf.py
